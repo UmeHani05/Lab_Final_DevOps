@@ -1,0 +1,5 @@
+Jobs:
+    tests:
+        -name: check health
+        assert: test_app health
+        -
